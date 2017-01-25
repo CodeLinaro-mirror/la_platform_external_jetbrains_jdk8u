@@ -48,11 +48,12 @@ make
 
 Install:
 
-* Cygwin x64 (http://www.cygwin.com/)
-  Required packages (binutils, cpio, diffutils, file, gawk, gcc-core, m4, unzip, zip)
+* [Cygwin x64](http://www.cygwin.com/)
+  Required packages (binutils, cpio, diffutils, file, gawk, gcc-core, make, m4, unzip, zip)
 * Windows SDK 7.1 offline installer [GRMSDKX_EN_DVD.iso](https://download.microsoft.com/download/F/1/0/F10113F5-B750-4969-A255-274341AC6BCE/GRMSDKX_EN_DVD.iso)
 Run Setup\SDKSetup 
 * Visual Studio Express 2010 offline installer [VS2010Express1.iso](http://download.microsoft.com/download/1/E/5/1E5F1C0A-0D5B-426A-A603-1798B951DDAE/VS2010Express1.iso)
+  * [Virtual CloneDrive](http://www.elby.ch/products/vcd.html) may help to mount ISO images
 * [DirectX 9.0 SDK](http://www.microsoft.com/en-us/download/details.aspx?id=6812)
 * [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
@@ -108,6 +109,9 @@ and put Xcode.app into /Applications/Xcode4
 
 _The latest XCode can be used, but you need to run make with COMPILER_WARNINGS_FATAL=false_
 
+Command Line Tools
+* Download and install Command Line Tools via XCode Preferences / Downloads or from https://developer.apple.com (for example, [Command Line Tools, April 2014](https://developer.apple.com/downloads/download.action?path=Developer_Tools/command_line_tools_os_x_mountain_lion_for_xcode__april_2014/command_line_tools_for_osx_mountain_lion_april_2014.dmg) for OS X Mountain Lion).
+
 Freetype
 * Install [XQuartz](https://dl.bintray.com/xquartz/downloads/XQuartz-2.7.9.dmg) or build Freetype from 
  [sources](https://www.freetype.org/download.html)
@@ -123,7 +127,7 @@ Configure and build jdk
 ```
 export MACOSX_DEPLOYMENT_TARGET=10.8
 cd /path_to_jdk8/
-bash configure --with-xcode-path=/Applications/Xcode4/Xcode4.app --with-freetype=/path_to_freetype
+bash configure --with-xcode-path=/Applications/Xcode4/Xcode4.app --with-freetype=/opt/X11/lib --with-freetype-include=/usr/X11/include/freetype2
 make images
 ```
 or
@@ -131,3 +135,6 @@ or
 make COMPILER_WARNINGS_FATAL=false images
 ```
 for the latest XCode
+
+##Contribution
+We will be happy to receive your pull requests. Before you submit one, please sign our Contributor License Agreement (CLA)  https://www.jetbrains.com/agreements/cla/ 
