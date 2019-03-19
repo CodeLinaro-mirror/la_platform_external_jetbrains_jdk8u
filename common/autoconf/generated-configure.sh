@@ -4565,11 +4565,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool BASENAME=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for BASENAME" >&5
 $as_echo_n "checking for BASENAME... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool BASENAME=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool BASENAME=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -4758,11 +4758,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool BASH=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for BASH" >&5
 $as_echo_n "checking for BASH... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool BASH=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool BASH=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -4951,11 +4951,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool CAT=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for CAT" >&5
 $as_echo_n "checking for CAT... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool CAT=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool CAT=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -5144,11 +5144,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool CHMOD=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for CHMOD" >&5
 $as_echo_n "checking for CHMOD... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool CHMOD=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool CHMOD=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -5337,11 +5337,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool CMP=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for CMP" >&5
 $as_echo_n "checking for CMP... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool CMP=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool CMP=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -5530,11 +5530,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool COMM=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for COMM" >&5
 $as_echo_n "checking for COMM... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool COMM=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool COMM=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -5723,11 +5723,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool CP=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for CP" >&5
 $as_echo_n "checking for CP... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool CP=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool CP=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -5916,11 +5916,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool CUT=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for CUT" >&5
 $as_echo_n "checking for CUT... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool CUT=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool CUT=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -6109,11 +6109,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool DATE=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for DATE" >&5
 $as_echo_n "checking for DATE... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool DATE=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool DATE=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -6302,11 +6302,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool DIFF=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for DIFF" >&5
 $as_echo_n "checking for DIFF... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool DIFF=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool DIFF=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -6495,11 +6495,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool DIRNAME=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for DIRNAME" >&5
 $as_echo_n "checking for DIRNAME... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool DIRNAME=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool DIRNAME=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -6688,11 +6688,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool ECHO=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for ECHO" >&5
 $as_echo_n "checking for ECHO... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool ECHO=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool ECHO=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -6881,11 +6881,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool EXPR=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for EXPR" >&5
 $as_echo_n "checking for EXPR... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool EXPR=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool EXPR=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -7074,11 +7074,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool FILE=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for FILE" >&5
 $as_echo_n "checking for FILE... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool FILE=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool FILE=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -7267,11 +7267,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool FIND=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for FIND" >&5
 $as_echo_n "checking for FIND... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool FIND=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool FIND=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -7460,11 +7460,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool HEAD=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for HEAD" >&5
 $as_echo_n "checking for HEAD... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool HEAD=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool HEAD=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -7653,11 +7653,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool LN=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for LN" >&5
 $as_echo_n "checking for LN... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool LN=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool LN=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -7846,11 +7846,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool LS=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for LS" >&5
 $as_echo_n "checking for LS... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool LS=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool LS=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -8039,11 +8039,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool MKDIR=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for MKDIR" >&5
 $as_echo_n "checking for MKDIR... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool MKDIR=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool MKDIR=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -8232,11 +8232,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool MKTEMP=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for MKTEMP" >&5
 $as_echo_n "checking for MKTEMP... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool MKTEMP=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool MKTEMP=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -8425,11 +8425,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool MV=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for MV" >&5
 $as_echo_n "checking for MV... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool MV=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool MV=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -8618,11 +8618,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool NAWK=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for NAWK" >&5
 $as_echo_n "checking for NAWK... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool NAWK=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool NAWK=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -8811,11 +8811,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool PRINTF=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for PRINTF" >&5
 $as_echo_n "checking for PRINTF... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool PRINTF=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool PRINTF=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -9004,11 +9004,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool RM=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for RM" >&5
 $as_echo_n "checking for RM... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool RM=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool RM=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -9197,11 +9197,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool SH=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for SH" >&5
 $as_echo_n "checking for SH... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool SH=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool SH=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -9390,11 +9390,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool SORT=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for SORT" >&5
 $as_echo_n "checking for SORT... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool SORT=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool SORT=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -9583,11 +9583,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool TAIL=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for TAIL" >&5
 $as_echo_n "checking for TAIL... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool TAIL=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool TAIL=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -9776,11 +9776,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool TAR=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for TAR" >&5
 $as_echo_n "checking for TAR... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool TAR=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool TAR=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -9969,11 +9969,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool TEE=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for TEE" >&5
 $as_echo_n "checking for TEE... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool TEE=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool TEE=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -10162,11 +10162,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool TOUCH=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for TOUCH" >&5
 $as_echo_n "checking for TOUCH... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool TOUCH=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool TOUCH=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -10355,11 +10355,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool TR=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for TR" >&5
 $as_echo_n "checking for TR... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool TR=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool TR=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -10548,11 +10548,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool UNAME=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for UNAME" >&5
 $as_echo_n "checking for UNAME... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool UNAME=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool UNAME=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -10741,11 +10741,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool UNIQ=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for UNIQ" >&5
 $as_echo_n "checking for UNIQ... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool UNIQ=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool UNIQ=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -10934,11 +10934,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool WC=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for WC" >&5
 $as_echo_n "checking for WC... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool WC=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool WC=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -11127,11 +11127,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool WHICH=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for WHICH" >&5
 $as_echo_n "checking for WHICH... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool WHICH=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool WHICH=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -11320,11 +11320,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool XARGS=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for XARGS" >&5
 $as_echo_n "checking for XARGS... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool XARGS=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool XARGS=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -11508,11 +11508,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool AWK=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for AWK" >&5
 $as_echo_n "checking for AWK... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool AWK=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool AWK=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -11735,11 +11735,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool GREP=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for GREP" >&5
 $as_echo_n "checking for GREP... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool GREP=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool GREP=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -11970,11 +11970,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool EGREP=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for EGREP" >&5
 $as_echo_n "checking for EGREP... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool EGREP=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool EGREP=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -12205,11 +12205,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool FGREP=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for FGREP" >&5
 $as_echo_n "checking for FGREP... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool FGREP=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool FGREP=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -12444,11 +12444,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool SED=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for SED" >&5
 $as_echo_n "checking for SED... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool SED=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool SED=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -12644,11 +12644,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool CYGPATH=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for CYGPATH" >&5
 $as_echo_n "checking for CYGPATH... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool CYGPATH=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool CYGPATH=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -12830,11 +12830,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool READLINK=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for READLINK" >&5
 $as_echo_n "checking for READLINK... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool READLINK=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool READLINK=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -13016,11 +13016,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool DF=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for DF" >&5
 $as_echo_n "checking for DF... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool DF=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool DF=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -13202,11 +13202,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool SETFILE=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for SETFILE" >&5
 $as_echo_n "checking for SETFILE... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool SETFILE=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool SETFILE=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -13388,11 +13388,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool CPIO=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for CPIO" >&5
 $as_echo_n "checking for CPIO... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool CPIO=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool CPIO=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -17403,11 +17403,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool UNZIP=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for UNZIP" >&5
 $as_echo_n "checking for UNZIP... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool UNZIP=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool UNZIP=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -17596,11 +17596,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool ZIP=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for ZIP" >&5
 $as_echo_n "checking for ZIP... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool ZIP=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool ZIP=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -17791,11 +17791,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool LDD=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for LDD" >&5
 $as_echo_n "checking for LDD... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool LDD=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool LDD=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -17983,11 +17983,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool READELF=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for READELF" >&5
 $as_echo_n "checking for READELF... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool READELF=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool READELF=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -18169,11 +18169,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool HG=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for HG" >&5
 $as_echo_n "checking for HG... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool HG=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool HG=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -18355,11 +18355,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool STAT=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for STAT" >&5
 $as_echo_n "checking for STAT... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool STAT=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool STAT=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -18541,11 +18541,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool TIME=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for TIME" >&5
 $as_echo_n "checking for TIME... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool TIME=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool TIME=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -18738,11 +18738,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool COMM=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for COMM" >&5
 $as_echo_n "checking for COMM... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool COMM=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool COMM=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -18934,11 +18934,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool DSYMUTIL=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for DSYMUTIL" >&5
 $as_echo_n "checking for DSYMUTIL... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool DSYMUTIL=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool DSYMUTIL=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -19127,11 +19127,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool XATTR=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for XATTR" >&5
 $as_echo_n "checking for XATTR... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool XATTR=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool XATTR=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -19319,11 +19319,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool CODESIGN=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for CODESIGN" >&5
 $as_echo_n "checking for CODESIGN... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool CODESIGN=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool CODESIGN=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -26810,11 +26810,12 @@ done
       else
         as_fn_error $? "User supplied compiler CC=$CC could not be found" "$LINENO" 5
       fi
-    else
-      # Otherwise it might already be a complete path
-      if test ! -x "$CC"; then
-        as_fn_error $? "User supplied compiler CC=$CC does not exist" "$LINENO" 5
-      fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#   else
+#     # Otherwise it might already be a complete path
+#     if test ! -x "[$]CC"; then
+#       AC_MSG_ERROR([User supplied compiler CC=[$]CC does not exist])
+#     fi
     fi
   else
     # No user supplied value. Locate compiler ourselves.
@@ -28551,11 +28552,12 @@ done
       else
         as_fn_error $? "User supplied compiler CXX=$CXX could not be found" "$LINENO" 5
       fi
-    else
-      # Otherwise it might already be a complete path
-      if test ! -x "$CXX"; then
-        as_fn_error $? "User supplied compiler CXX=$CXX does not exist" "$LINENO" 5
-      fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#   else
+#     # Otherwise it might already be a complete path
+#     if test ! -x "[$]CXX"; then
+#       AC_MSG_ERROR([User supplied compiler CXX=[$]CXX does not exist])
+#     fi
     fi
   else
     # No user supplied value. Locate compiler ourselves.
@@ -31299,11 +31301,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool AS=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for AS" >&5
 $as_echo_n "checking for AS... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool AS=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool AS=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -31926,11 +31928,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool AR=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for AR" >&5
 $as_echo_n "checking for AR... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool AR=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool AR=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -32931,11 +32933,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool LIPO=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for LIPO" >&5
 $as_echo_n "checking for LIPO... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool LIPO=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool LIPO=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -34443,11 +34445,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool STRIP=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for STRIP" >&5
 $as_echo_n "checking for STRIP... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool STRIP=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool STRIP=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -34911,11 +34913,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool NM=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for NM" >&5
 $as_echo_n "checking for NM... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool NM=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool NM=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -35379,11 +35381,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool GNM=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for GNM" >&5
 $as_echo_n "checking for GNM... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool GNM=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool GNM=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -35848,11 +35850,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool MCS=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for MCS" >&5
 $as_echo_n "checking for MCS... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool MCS=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool MCS=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -36428,11 +36430,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool STRIP=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for STRIP" >&5
 $as_echo_n "checking for STRIP... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool STRIP=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool STRIP=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -37049,11 +37051,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool NM=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for NM" >&5
 $as_echo_n "checking for NM... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool NM=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool NM=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -37634,11 +37636,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool OBJCOPY=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for OBJCOPY" >&5
 $as_echo_n "checking for OBJCOPY... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool OBJCOPY=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool OBJCOPY=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -38217,11 +38219,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool OBJDUMP=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for OBJDUMP" >&5
 $as_echo_n "checking for OBJDUMP... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool OBJDUMP=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool OBJDUMP=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -38717,11 +38719,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool BUILD_CC=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for BUILD_CC" >&5
 $as_echo_n "checking for BUILD_CC... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool BUILD_CC=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool BUILD_CC=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -39185,11 +39187,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool BUILD_CXX=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for BUILD_CXX" >&5
 $as_echo_n "checking for BUILD_CXX... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool BUILD_CXX=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool BUILD_CXX=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -39653,11 +39655,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool BUILD_LD=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for BUILD_LD" >&5
 $as_echo_n "checking for BUILD_LD... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool BUILD_LD=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool BUILD_LD=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -40411,11 +40413,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool JTREGEXE=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for JTREGEXE" >&5
 $as_echo_n "checking for JTREGEXE... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool JTREGEXE=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool JTREGEXE=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi
@@ -52194,11 +52196,11 @@ fi
 $as_echo "$as_me: Will use user supplied tool CCACHE=$tool_specified" >&6;}
         { $as_echo "$as_me:${as_lineno-$LINENO}: checking for CCACHE" >&5
 $as_echo_n "checking for CCACHE... " >&6; }
-        if test ! -x "$tool_specified"; then
-          { $as_echo "$as_me:${as_lineno-$LINENO}: result: not found" >&5
-$as_echo "not found" >&6; }
-          as_fn_error $? "User supplied tool CCACHE=$tool_specified does not exist or is not executable" "$LINENO" 5
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool CCACHE=$tool_specified does not exist or is not executable])
+#       fi
         { $as_echo "$as_me:${as_lineno-$LINENO}: result: $tool_specified" >&5
 $as_echo "$tool_specified" >&6; }
       fi

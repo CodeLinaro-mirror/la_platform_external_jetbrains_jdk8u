@@ -489,11 +489,12 @@ AC_DEFUN([TOOLCHAIN_FIND_COMPILER],
       else
         AC_MSG_ERROR([User supplied compiler $1=[$]$1 could not be found])
       fi
-    else
-      # Otherwise it might already be a complete path
-      if test ! -x "[$]$1"; then
-        AC_MSG_ERROR([User supplied compiler $1=[$]$1 does not exist])
-      fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#   else
+#     # Otherwise it might already be a complete path
+#     if test ! -x "[$]$1"; then
+#       AC_MSG_ERROR([User supplied compiler $1=[$]$1 does not exist])
+#     fi
     fi
   else
     # No user supplied value. Locate compiler ourselves.

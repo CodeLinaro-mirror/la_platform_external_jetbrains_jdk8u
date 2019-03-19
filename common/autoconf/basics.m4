@@ -315,10 +315,11 @@ AC_DEFUN([BASIC_SETUP_TOOL],
         # Otherwise we believe it is a complete path. Use it as it is.
         AC_MSG_NOTICE([Will use user supplied tool $1=$tool_specified])
         AC_MSG_CHECKING([for $1])
-        if test ! -x "$tool_specified"; then
-          AC_MSG_RESULT([not found])
-          AC_MSG_ERROR([User supplied tool $1=$tool_specified does not exist or is not executable])
-        fi
+# Android Studio: $tool_specified may contain a command with arguments, not just a path
+#       if test ! -x "$tool_specified"; then
+#         AC_MSG_RESULT([not found])
+#         AC_MSG_ERROR([User supplied tool $1=$tool_specified does not exist or is not executable])
+#       fi
         AC_MSG_RESULT([$tool_specified])
       fi
     fi
